@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Bilhete de Identidade Angolano</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        .form-container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="text"],
+        input[type="date"],
+        input[type="tel"],
+        select {
+            width: 100%;
+            padding: 8px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            font-size: 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+        <h2>Formulário de Bilhete de Identidade Angolano</h2>
+        <form action="/enviar-dados" method="post">
+
+            <!-- Nome completo -->
+            <div class="form-group">
+                <label for="nome_completo">Nome Completo</label>
+                <input type="text" id="nome_completo" name="nome_completo" required>
+            </div>
+
+            <div class="form-group">
+                <label for="nome_completo">Filiação</label>
+                <input type="text" id="nome_filiacao" name="nome_filiacao" required>
+            </div>
+
+
+            <!-- Número de Bilhete -->
+            <div class="form-group">
+                <label for="numero_bilhete">Número do Bilhete de Identidade</label>
+                <input type="text" id="numero_bilhete" name="numero_bilhete" required>
+            </div>
+
+            <!-- Residência -->
+            <div class="form-group">
+                <label for="residencia">Residência</label>
+                <input type="text" id="residencia" name="residencia" required>
+            </div>
+
+            <!-- Naturalidade -->
+            <div class="form-group">
+                <label for="naturalidade">Naturalidade</label>
+                <input type="text" id="naturalidade" name="naturalidade" required>
+            </div>
+
+            <div class="form-group">
+                <label for="provincia">Província</label>
+                <select id="provincia" name="provincia" required>
+                    <option value="1">Bengo</option>
+                    <option value="2">Benguela</option>
+                    <option value="3">Bié</option>
+                    <option value="4">Cabinda</option>
+                    <option value="5">Cunene</option>
+                    <option value="6">Huambo</option>
+                    <option value="7">Huíla</option>
+                    <option value="8">Kuando Kubango</option>
+                    <option value="9">Kuanza-Norte</option>
+                    <option value="10">Kuanza-Sul</option>
+                    <option value="11">Luanda</option>
+                    <option value="12">Lunda-Norte</option>
+                    <option value="13">Lunda-Sul</option>
+                    <option value="14">Malanje</option>
+                    <option value="15">Moxico</option>
+                    <option value="16">Namibe</option>
+                    <option value="17">Uíge</option>
+                    <option value="18">Zaire</option>
+
+                    <!-- Adicione mais províncias conforme necessário -->
+                </select>
+            </div>
+
+
+
+
+            <!-- Data de Nascimento -->
+            <div class="form-group">
+                <label for="data_nascimento">Data de Nascimento</label>
+                <input type="date" id="data_nascimento" name="data_nascimento" required>
+            </div>
+
+            <!-- Sexo -->
+            <div class="form-group">
+    <label>Sexo</label>
+
+    <label>
+        <input type="radio" name="sexo" value="masculino" required>
+        Masculino
+    </label>
+
+    <label>
+        <input type="radio" name="sexo" value="feminino" required>
+        Feminino
+    </label>
+</div>
+              <!-- Estado de Saúde -->
+<div class="form-group">
+    <label>Estado de Saúde</label>
+
+    <label>
+        <input type="checkbox" name="saude[]" value="saudavel">
+        Saudável
+    </label><br>
+
+    <label>
+        <input type="checkbox" name="saude[]" value="deficiencia_fisica">
+        Deficiência Física
+    </label><br>
+
+    <label>
+        <input type="checkbox" name="saude[]" value="deficiencia_visual">
+        Deficiência Visual
+    </label><br>
+
+    <label>
+        <input type="checkbox" name="saude[]" value="deficiencia_auditiva">
+        Deficiência Auditiva
+    </label><br>
+
+    <label>
+        <input type="checkbox" name="saude[]" value="doenca_cronica">
+        Doença Crónica
+    </label><br>
+
+    <label>
+        <input type="checkbox" name="saude[]" value="outros">
+        Outros
+    </label>
+</div>
+
+
+             <!-- Altura -->
+            <div class="form-group">
+                <label for="naturalidade">Altura(m)</label>
+                <input type="text" id="altura" name="altura" required>
+            </div>
+
+
+             <!-- Estado Civil -->
+            <div class="form-group">
+                <label for="sexo">Estado Civil</label>
+                <select id="estado_civil" name="estado_civil" required>
+                    <option value="">Selecione...</option>
+                    <option value="Solteiro(a)">Masculino</option>
+                    <option value="Casado(action)">Feminino</option>
+                    <option value="Divorciado(a)">Divorciado(a)</option>
+                    <option value="Viúvo(a)">Viúvo(a)</option>
+                </select>
+            </div>
+
+             <!-- Data de Emissão -->
+            <div class="form-group">
+                <label for="data_de_emissao">Data de Emissão</label>
+                <input type="date" id="data_de_emissao" name="data_de_emissao" required>
+            </div>
+
+             <!-- Data de Validação -->
+            <div class="form-group">
+                <label for="data_de_validacao">Data de Validação</label>
+                <input type="date" id="data_de_validacao" name="data_de_validacao" required>
+            </div>
+
+
+         
+            <!-- Foto -->
+            <div class="form-group">
+                <label for="foto">Foto (Opcional)</label>
+                <input type="file" id="foto" name="foto">
+            </div>
+
+            <!-- Assinatura -->
+            <div class="form-group">
+                <label for="assinatura">Assinatura (Opcional)</label>
+                <input type="file" id="assinatura" name="assinatura">
+            </div>
+
+            <div class="form-group">
+                <button type="submit">Submeter</button>
+            </div>
+        </form>
+    </div>
+    <br>
+    <br>
+    <hr>
+    
+<!-- Link para o Documento PDF -->
+<div class="form-group">
+    <label for="documento_pdf_link">Clique abaixo para acessar ao Relatório em PDF</label><br>
+    <a href="Relatório/Relatório.pdf" target="_blank" title="Clique para abrir o PDF">
+        Acessar Documento PDF
+    </a>
+</div>
+
+
+
+</body>
+
+
+
+</html>
